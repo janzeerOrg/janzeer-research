@@ -17,6 +17,7 @@ https://github.com/janzeerOrg/janzeer-docs
 |---|---|---|---|
 | 0001 | [Post-quantum signatures for user accounts](notes/0001-post-quantum-accounts.md) | Plan | 2026-12-25 |
 | 0002 | [Post-quantum signatures for validators and the P2P handshake](notes/0002-post-quantum-validators.md) | Plan | 2026-12-25 |
+| 0003 | [Absent validators: suspension after repeated downtime](notes/0003-absent-validators.md) | Decided | 2026-12-26 |
 
 ## Status words
 
